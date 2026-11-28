@@ -10,7 +10,7 @@ const { post } = Astro.props;
 const { slug, category, title, cover } = post.data;
 ---
 
-<a href={`/blog/${slug}`} class="rc">
+<a href={`/blog/${slug}/`} class="rc">
   {cover ? (
     <Image src={cover} alt={title} width={400} height={250} class="rc-thumb" />
   ) : (
