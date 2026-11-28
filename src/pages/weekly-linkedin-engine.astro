@@ -9,9 +9,15 @@ const description =
 <BaseLayout title={title} description={description} path="/weekly-linkedin-engine/">
   <nav class="nav">
     <a href="/" class="nav-brand">Elesha Piper</a>
-    <a href="/#packages">Packages</a>
-    <a href="/blog/">Blog</a>
-    <a href="/#about">About</a>
+    <div class="nav-links" id="nav-links-engine">
+      <a href="/#packages">Packages</a>
+      <a href="/blog/">Blog</a>
+      <a href="/#about">About</a>
+    </div>
+    <button type="button" class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links-engine">
+      <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+      <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"></line><line x1="6" y1="18" x2="18" y2="6"></line></svg>
+    </button>
     <a href="mailto:hello@eleshapiper.com.au" class="cta cta-navy" style="color:#fff;">Get in touch</a>
   </nav>
 
