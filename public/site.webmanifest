@@ -1,0 +1,11 @@
+{
+  "name": "Elesha Piper",
+  "short_name": "Elesha Piper",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "theme_color": "#223382",
+  "background_color": "#f4efe8",
+  "display": "standalone"
+}
