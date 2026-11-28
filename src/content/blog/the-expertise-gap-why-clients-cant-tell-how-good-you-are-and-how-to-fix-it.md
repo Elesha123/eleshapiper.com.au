@@ -6,6 +6,7 @@ category: "Niche Positioning"
 pubDate: 2026-11-28
 readTime: "9 min read"
 authorRole: "Niche Positioning & Content Strategy Consultant"
+cover: "./the-expertise-gap-why-clients-cant-tell-how-good-you-are-and-how-to-fix-it.png"
 faq:
   - question: "What is the best way for a service business to show its expertise online?"
     answer: "The best way is to publish practical, plain-English guides, case breakdowns, and real observations written for one specific audience. When someone reads an article that nails their exact situation before a sales call, they already trust you before you even speak."
