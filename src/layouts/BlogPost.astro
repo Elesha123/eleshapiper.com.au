@@ -10,7 +10,7 @@ interface Props {
 }
 
 const { post } = Astro.props;
-const { title, description, slug, category, pubDate, updatedDate, readTime, cover, faq } = post.data;
+const { title, description, slug, category, pubDate, updatedDate, readTime, cover, faq, authorRole } = post.data;
 
 const displayDate = pubDate.toLocaleDateString('en-AU', {
   day: 'numeric',
@@ -40,7 +40,7 @@ const articleSchema = {
     '@type': 'Person',
     name: 'Elesha Piper',
     url: 'https://eleshapiper.com.au',
-    jobTitle: 'LinkedIn Content Strategist & Ghostwriter',
+    jobTitle: authorRole ?? 'LinkedIn Content Strategist & Ghostwriter',
     description:
       'Content strategist with a decade of experience ghostwriting for consultants, advisors and financial-services columnists.',
   },
@@ -114,7 +114,7 @@ const jsonLd = faqSchema ? [articleSchema, breadcrumbSchema, faqSchema] : [artic
 
     {faq && faq.length > 0 && (
       <div class="faq">
-        <h2>Frequently asked questions</h2>
+        <h2 id="frequently-asked-questions">Frequently asked questions</h2>
         {faq.map((item) => (
           <details class="faq-item">
             <summary>{item.question}</summary>
@@ -206,6 +206,35 @@ const jsonLd = faqSchema ? [articleSchema, breadcrumbSchema, faqSchema] : [artic
   .prose figure { margin: 1.6em 0; }
   .prose figcaption { font-size: 14px; color: rgba(17,17,68,.55); margin-top: 10px; text-align: center; }
   .prose hr { border: 0; border-top: 1px solid #DAD1C8; margin: 2.4em 0; }
+
+  /* GFM tables */
+  .prose table { width: 100%; display: block; overflow-x: auto; border-collapse: collapse; margin: 1.8em 0;
+    font-size: 15px; line-height: 1.5; border-radius: var(--r-md); }
+  .prose th, .prose td { text-align: left; padding: 12px 18px; vertical-align: top; border-bottom: 1px solid #DAD1C8; }
+  .prose thead th { background: var(--navy); color: #fff; font-family: var(--font-heading); font-weight: 600;
+    text-transform: uppercase; letter-spacing: .03em; font-size: 13px; white-space: nowrap; }
+  .prose tbody tr:nth-child(even) { background: rgba(34,51,130,.03); }
+  .prose tbody td, .prose tbody th { color: rgba(17,17,68,.82); }
+  .prose tbody tr:last-child td, .prose tbody tr:last-child th { border-bottom: none; }
+
+  /* key takeaways callout */
+  .takeaways { background: rgba(18,156,134,.06); border: 1px solid rgba(18,156,134,.25);
+    border-left: 4px solid var(--green); border-radius: var(--r-md); padding: 20px 26px; margin: 1.8em 0; }
+  .takeaways-label { font-family: var(--font-heading); font-weight: 700; text-transform: uppercase;
+    letter-spacing: .1em; font-size: 13px; color: #0d7a69; margin: 0; }
+  .takeaways ul { margin: 12px 0 0; padding-left: 1.2em; }
+  .takeaways li { font-size: 15.5px; line-height: 1.6; color: rgba(17,17,68,.82); margin-top: .5em; }
+  .takeaways li::marker { color: var(--green); }
+
+  /* table of contents box */
+  .toc { background: #fff; border: 1px solid #DAD1C8; border-radius: var(--r-md); box-shadow: var(--shadow-1);
+    padding: 22px 26px; margin: 1.8em 0; }
+  .toc-label { font-family: var(--font-heading); font-weight: 700; text-transform: uppercase;
+    letter-spacing: .1em; font-size: 13px; color: var(--navy); margin: 0; }
+  .toc ol { margin: 12px 0 0; padding-left: 1.2em; }
+  .toc li { font-size: 15px; line-height: 1.6; margin-top: .4em; }
+  .toc a { text-decoration: none; }
+  .toc a:hover { text-decoration: underline; }
 
   /* ---- FAQ accordion ---- */
   .faq { max-width: 720px; margin: clamp(48px, 7vh, 72px) auto 0; padding: 0 var(--edge); }
