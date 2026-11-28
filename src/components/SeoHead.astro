@@ -7,7 +7,7 @@ interface Props {
   path: string; // e.g. "/", "/blog/my-post", "/free/my-magnet"
   type?: 'website' | 'article';
   ogImage?: string;
-  jsonLd?: Record<string, unknown>;
+  jsonLd?: Record<string, unknown> | Record<string, unknown>[];
 }
 
 const { title, description, path, type = 'website', ogImage, jsonLd } = Astro.props;

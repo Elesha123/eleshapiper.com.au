@@ -6,7 +6,7 @@ interface Props {
   description: string;
   path: string;
   ogImage?: string;
-  jsonLd?: Record<string, unknown>;
+  jsonLd?: Record<string, unknown> | Record<string, unknown>[];
 }
 
 const { title, description, path, ogImage, jsonLd } = Astro.props;
