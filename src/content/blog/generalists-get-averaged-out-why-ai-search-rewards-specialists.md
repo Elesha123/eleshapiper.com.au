@@ -6,6 +6,7 @@ category: "AI Visibility"
 pubDate: 2026-11-28
 readTime: "8 min read"
 authorRole: "Niche Positioning & Content Strategy Consultant"
+cover: "./generalists-get-averaged-out-why-ai-search-rewards-specialists.png"
 faq:
   - question: "What is Generative Engine Optimisation (GEO) for service businesses?"
     answer: "Generative Engine Optimisation (GEO) is the practice of structuring your website content, niche focus, and third-party mentions so AI tools like ChatGPT, Gemini, and Perplexity recommend your firm. Unlike traditional SEO, which aims to rank blue links, GEO focuses on giving AI engines clear, verifiable proof that you solve a specific problem."
