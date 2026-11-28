@@ -6,6 +6,7 @@ category: "Niche Positioning"
 pubDate: 2026-11-28
 readTime: "8 min read"
 authorRole: "Niche Positioning & Content Strategy Consultant"
+cover: "./stop-writing-content-nobody-asked-for.png"
 faq:
   - question: "How often should a professional services firm publish new content?"
     answer: "For most service businesses, one thoroughly researched, genuinely useful article a month is far more effective than publishing weekly filler. Consistency matters, but depth and relevance are what earn client trust, organic rankings, and AI search recommendations."
