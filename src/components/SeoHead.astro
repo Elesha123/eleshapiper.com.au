@@ -12,7 +12,13 @@ interface Props {
 
 const { title, description, path, type = 'website', ogImage, jsonLd } = Astro.props;
 
-const canonicalURL = new URL(path, Astro.site);
+// Every real route on this site is served at a trailing-slash URL (Astro's
+// static output is <path>/index.html). A canonical tag missing that slash
+// points at a URL Netlify 301-redirects away from its own canonical — which
+// is exactly what gets a page excluded from Google's index as "page with
+// redirect". Normalize here so no caller can reintroduce the bug.
+const normalizedPath = path.endsWith('/') ? path : `${path}/`;
+const canonicalURL = new URL(normalizedPath, Astro.site);
 const resolvedOgImage = ogImage ? new URL(ogImage, Astro.site).toString() : undefined;
 ---
 
