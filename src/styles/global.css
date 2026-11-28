@@ -58,17 +58,32 @@ h1, h2, h3, h4 { font-family: var(--font-heading); font-weight: var(--font-headi
 
 /* nav (shared frame across home / blog / lead-magnet pages) */
 .nav { position: sticky; top: 0; z-index: 50; display: flex; align-items: center; gap: 28px;
-  padding: 14px var(--edge);
+  padding: 14px var(--edge); flex-wrap: wrap;
   background: color-mix(in srgb, var(--baby) 78%, transparent);
   backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
   border-bottom: 1px solid #DAD1C8; }
 .nav-brand { font-family: var(--font-heading); font-weight: 700; text-transform: uppercase;
   letter-spacing: 0.06em; font-size: 20px; color: var(--navy-ink); margin-right: auto; text-decoration: none; }
+.nav-links { display: flex; align-items: center; gap: 28px; }
 .nav a:not(.cta) { font-size: 14px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase;
   text-decoration: none; color: var(--ink); opacity: .75; transition: opacity .15s; white-space: nowrap; }
 .nav a:not(.cta):hover { opacity: 1; color: var(--navy); }
 .nav .cta { padding: 10px 22px; font-size: 15px; }
-@media (max-width: 640px) { .nav a:not(.cta) { display: none; } }
+
+.nav-toggle { display: none; background: none; border: 0; padding: 8px; margin: -8px 0 -8px -4px;
+  cursor: pointer; color: var(--navy-ink); }
+.nav-toggle svg { display: block; width: 24px; height: 24px; }
+.nav-toggle .icon-close { display: none; }
+.nav-toggle[aria-expanded="true"] .icon-menu { display: none; }
+.nav-toggle[aria-expanded="true"] .icon-close { display: block; }
+
+@media (max-width: 640px) {
+  .nav-toggle { display: inline-flex; align-items: center; justify-content: center; }
+  .nav-links { display: none; order: 5; width: 100%; flex-direction: column; align-items: flex-start;
+    gap: 4px; padding-top: 10px; }
+  .nav.is-open .nav-links { display: flex; }
+  .nav-links a:not(.cta) { display: block; width: 100%; padding: 10px 2px; opacity: 1; }
+}
 
 /* section heads (shared across all page types) */
 .section-eyebrow { display: inline-block; font-size: 13px; font-weight: 700; letter-spacing: 0.14em;

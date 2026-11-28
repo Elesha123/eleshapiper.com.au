@@ -19,5 +19,21 @@ const { title, description, path, ogImage, jsonLd } = Astro.props;
   </head>
   <body>
     <slot />
+    <script>
+      document.querySelectorAll<HTMLButtonElement>('.nav-toggle').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const nav = btn.closest('.nav');
+          const isOpen = nav?.classList.toggle('is-open') ?? false;
+          btn.setAttribute('aria-expanded', String(isOpen));
+        });
+      });
+      document.querySelectorAll<HTMLAnchorElement>('.nav-links a').forEach((link) => {
+        link.addEventListener('click', () => {
+          const nav = link.closest('.nav');
+          nav?.classList.remove('is-open');
+          nav?.querySelector('.nav-toggle')?.setAttribute('aria-expanded', 'false');
+        });
+      });
+    </script>
   </body>
 </html>
