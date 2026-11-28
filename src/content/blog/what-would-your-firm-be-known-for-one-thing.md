@@ -6,6 +6,7 @@ category: "Niche Positioning"
 pubDate: 2026-11-28
 readTime: "9 min read"
 authorRole: "Niche Positioning & Content Strategy Consultant"
+cover: "./what-would-your-firm-be-known-for-one-thing.png"
 faq:
   - question: "Does choosing a niche mean I have to fire existing clients outside that niche?"
     answer: "No. Choosing a niche changes what you lead with publicly in your marketing, website, and thought leadership — not who you are allowed to serve. Most specialist service firms keep serving existing clients and warm referrals across broader sectors while focusing their proactive growth on one primary audience."
