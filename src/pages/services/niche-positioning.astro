@@ -1,0 +1,118 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const title = 'Niche Positioning & Content Strategy — Elesha Piper';
+const description =
+  'A focused engagement to help your firm choose the one audience and problem you want to be known for, then turn that focus into messaging and content that wins referrals.';
+---
+
+<BaseLayout title={title} description={description} path="/services/niche-positioning/">
+  <nav class="nav">
+    <a href="/" class="nav-brand">Elesha Piper</a>
+    <div class="nav-links" id="nav-links-niche">
+      <a href="/#packages">Packages</a>
+      <a href="/blog/">Blog</a>
+      <a href="/#about">About</a>
+    </div>
+    <button type="button" class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links-niche">
+      <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+      <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"></line><line x1="6" y1="18" x2="18" y2="6"></line></svg>
+    </button>
+    <a href="mailto:hello@eleshapiper.com.au" class="cta cta-navy" style="color:#fff;">Get in touch</a>
+  </nav>
+
+  <header class="svc-hero">
+    <div class="wrap svc-hero-in">
+      <span class="svc-eyebrow">Service</span>
+      <h1>Niche Positioning &amp; Content Strategy</h1>
+      <p class="sub">A focused engagement to help your firm choose the one audience and problem you want to be known for — then turn that focus into website messaging, content pillars and a referral story that actually travels.</p>
+      <div class="row">
+        <a href="/book/" class="cta cta-yellow">Book a consultation</a>
+        <a href="mailto:hello@eleshapiper.com.au" class="cta cta-ghost">Ask a question first</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="svc-included">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-eyebrow">What's included</span>
+        <h2 class="section-title">A clear path from "we do a bit of everything" to "that's exactly who I need"</h2>
+      </div>
+      <div class="svc-grid">
+        <div class="svc-card">
+          <h3>Positioning workshop</h3>
+          <p>A structured session to find the audience and problem your firm already serves best — drawn from your real client history, not a guess.</p>
+        </div>
+        <div class="svc-card">
+          <h3>Messaging rewrite</h3>
+          <p>Your homepage, bio and one-line pitch rebuilt around that one clear focus, so a referral partner can describe you in a sentence.</p>
+        </div>
+        <div class="svc-card">
+          <h3>Content pillars</h3>
+          <p>A repeatable set of topics and angles so you always know what to publish next, instead of staring at a blank page every month.</p>
+        </div>
+        <div class="svc-card">
+          <h3>Rollout support</h3>
+          <p>Guidance on introducing the new positioning to existing clients and referral partners without alarming anyone outside your new focus.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="svc-for">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-eyebrow">Who it's for</span>
+        <h2 class="section-title">Consultants and professional services firms who are quietly excellent and loudly generic</h2>
+      </div>
+      <p class="svc-for-body">If your website currently says something like "full-service" or "we help all kinds of clients," and you suspect that's making you harder to refer and easier to compare on price, this engagement is built for you.</p>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="wrap">
+      <h2>Ready to find your one thing?</h2>
+      <p>Book a short, no-pressure consultation and we'll talk through where your firm is now and whether this is the right fit.</p>
+      <a href="/book/" class="cta cta-yellow">Book a consultation</a>
+    </div>
+  </section>
+
+  <footer class="site-footer">© 2026 Elesha Piper — LinkedIn content strategy, newsletters and articles.</footer>
+</BaseLayout>
+
+<style is:global>
+  .svc-hero { position: relative; overflow: clip; color: #fff;
+    background: radial-gradient(800px 460px at 88% -10%, rgba(155,172,216,.32), transparent 60%),
+      linear-gradient(160deg, #2a3a94 0%, var(--navy-deep) 48%, var(--navy-ink) 100%); }
+  .svc-hero::after { content: ""; position: absolute; inset: 0; pointer-events: none;
+    background-image: radial-gradient(rgba(255,255,255,.13) 1px, transparent 1.5px); background-size: 30px 30px;
+    mask-image: linear-gradient(115deg, transparent 45%, black 88%); }
+  .svc-hero-in { position: relative; z-index: 1; padding-block: clamp(56px, 8vh, 96px); max-width: 780px; }
+  .svc-eyebrow { display: inline-flex; gap: 9px; font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase;
+    color: var(--turq); border: 1px solid rgba(155,172,216,.4); border-radius: 999px; padding: 8px 18px; font-family: var(--font-heading); }
+  .svc-hero h1 { font-size: clamp(34px, 5vw, 56px); line-height: 1.02; margin: 20px 0 0; }
+  .svc-hero .sub { font-size: 17px; line-height: 1.6; max-width: 56ch; color: rgba(255,255,255,.85); margin: 18px 0 0; }
+  .svc-hero .row { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 28px; }
+
+  .section-head { text-align: center; max-width: 640px; margin: 0 auto; }
+
+  .svc-included { padding: clamp(64px, 9vh, 100px) 0; }
+  .svc-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin-top: 48px; }
+  .svc-card { background: #fff; border: 1px solid #DAD1C8; border-radius: var(--r-lg); padding: 28px 30px; box-shadow: var(--shadow-1); }
+  .svc-card h3 { font-size: 20px; margin: 0; color: var(--navy-ink); }
+  .svc-card p { font-size: 15px; line-height: 1.6; color: rgba(17,17,68,.75); margin: 12px 0 0; }
+
+  .svc-for { padding: 0 0 clamp(64px, 9vh, 100px); text-align: center; }
+  .svc-for-body { font-size: 17px; line-height: 1.65; color: rgba(17,17,68,.8); max-width: 68ch; margin: 24px auto 0; }
+
+  .final { padding: clamp(56px, 8vh, 96px) 0; position: relative; overflow: clip; color: #fff; text-align: center;
+    background: linear-gradient(160deg, #2a3a94 0%, var(--navy-deep) 50%, var(--navy-ink) 100%); }
+  .final .wrap { max-width: 720px; }
+  .final h2 { font-size: clamp(30px, 4.5vw, 48px); line-height: 1.0; margin: 0; }
+  .final p { font-size: 17px; line-height: 1.6; color: rgba(255,255,255,.85); margin: 16px auto 28px; max-width: 48ch; }
+
+  footer.site-footer { padding: 40px var(--edge); text-align: center; font-size: 14px; color: rgba(17,17,68,.6); border-top: 1px solid #DAD1C8; }
+
+  @media (max-width: 760px) { .svc-grid { grid-template-columns: 1fr; } }
+</style>
