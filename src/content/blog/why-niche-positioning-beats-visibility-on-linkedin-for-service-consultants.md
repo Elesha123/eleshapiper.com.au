@@ -6,6 +6,7 @@ category: "Niche Positioning"
 pubDate: 2026-12-05
 readTime: "9 min read"
 authorRole: "Niche Positioning & Content Strategy Consultant"
+cover: "./why-niche-positioning-beats-visibility-on-linkedin-for-service-consultants.webp"
 faq:
   - question: "Does niche positioning mean shrinking my market too much?"
     answer: "Niche positioning clarifies who your insight is built for first so buyers immediately see relevance. You can still take on adjacent work over time, but starting with a specific buyer constraint makes your message far easier to trust and act on."
